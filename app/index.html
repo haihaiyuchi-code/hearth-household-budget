@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth is a household budget site: track income and spending, plan monthly budgets by category, and watch savings grow. Your data stays in your browser.">
+<title>Hearth — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">Hearth</a>
+    <nav aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/insights">Insights</a>
+    </nav>
+  </div>
+  <p class="tagline">The Alvarez household budget — every dollar has a job.</p>
+</header>
+<main id="app"></main>
+<footer class="site-footer">
+  <p>Hearth keeps your budget on your own device: entries are stored in your browser's local storage and never uploaded anywhere.</p>
+  <p><button id="export-btn" type="button">Export backup (JSON)</button>
+  <button id="reset-btn" type="button">Reset to sample data</button></p>
+</footer>
+</body>
+</html>
